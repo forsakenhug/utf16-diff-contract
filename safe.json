@@ -1,0 +1,1 @@
+{"before":"a \ud83d\ude00 b","after":"a \ud83d\ude01 b","diffs":[[0,"a "],[-1,"\ud83d\ude00"],[1,"\ud83d\ude01"],[0," b"]]}
